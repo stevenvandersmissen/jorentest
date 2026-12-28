@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Werk — Joren Van Utterbeeck</title>
+    <meta
+      name="description"
+      content="Joren Van Utterbeeck woont in Lier en werkt in Mechelen. Ontdek zijn concertfoto’s, artiestenportretten en beelden van clubnachten."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="photos.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body data-theme="2" id="top" class="index">
+    <header>
+      <a class="brand" href="index.html"
+        ><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 60" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M13 21a26.5 26.5 0 0 1 50 0M13 39a26.5 26.5 0 0 0 50 0"/>
+<path stroke-width="2.7" d="M21 21A19 19 0 0 1 49 14M55 39A19 19 0 0 1 27 46"/>
+<path d="M3 30H18L23 24 29 38 36 15 43 45 50 23 55 34 59 30H73"/>
+<circle cx="53" cy="17" r="2" fill="currentColor" stroke="none"/>
+</svg>
+Joren<br />Van Utterbeeck</a
+      >
+      <nav>
+        <a href="index.html" aria-current="page">Werk</a
+        ><a href="about.html">Over Joren</a
+        ><a href="contact.html"
+          >Contact
+          <svg
+            aria-hidden="true"
+            width="1em"
+            height="1em"
+            viewBox="0 0 20 20"
+            style="vertical-align: middle"
+          >
+            <path
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              d="M3 17 17 3M4 3H17V16"
+            /></svg
+        ></a>
+      </nav>
+      <button id="theme" aria-label="Kleurthema kiezen" aria-expanded="false">
+        <b></b></button
+      ><button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+      <div id="themes" hidden>
+        <button>Noir / Lime</button><button>Electric Violet</button
+        ><button>Warm Print</button>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="headline">
+          <p class="label">
+            <i></i> Concertfotograaf / Lier &amp; Mechelen, BE
+          </p>
+          <h1>Live music<br /><em>in the wild.</em></h1>
+          <a class="cta" href="#work">Bekijk het werk <span>↓</span></a>
+        </div>
+        <div class="show">
+          <button id="lens" aria-label="Ontspan de sluiter voor een andere concertfoto">
+            <span class="optic"><img src="assets/images/live-04-900.webp" alt=""></span>
+          </button>
+          <div class="lens-label"><span id="credit" aria-live="polite">Sylvie Kreusch</span><span class="snap">Klik op de lens</span></div>
+        </div>
+      </section>
+      <section id="work">
+        <div class="sectiontop">
+          <div>
+            <p class="label">Portfolio &nbsp; / &nbsp; <span id="count" aria-live="polite"></span></p>
+            <h2>Selected work<em>.</em></h2>
+          </div>
+          <div class="views">
+            <button aria-pressed="true">Grid</button
+            ><button aria-pressed="false">3D</button>
+          </div>
+        </div>
+        <div class="tools">
+          <div class="filters" role="group" aria-label="Categorie"></div>
+          <select id="artist" aria-label="Artiest of locatie"></select>
+        </div>
+        <div id="grid"></div>
+        <button id="more" class="cta" hidden></button>
+        <div id="wall" hidden>
+          <div id="arc"></div>
+          <div class="controls">
+            <button aria-label="Vorige foto" class="prev">←</button
+            ><span class="num"></span
+            ><button aria-label="Volgende foto" class="next">→</button>
+          </div>
+        </div>
+      </section>
+      <dialog id="viewer" aria-label="Fotoweergave">
+        <button class="close" aria-label="Sluiten">×</button><img alt="" />
+        <div class="caption"></div>
+        <div class="controls">
+          <button aria-label="Vorige foto" class="prev">←</button
+          ><span class="num"></span
+          ><button aria-label="Volgende foto" class="next">→</button>
+        </div>
+      </dialog>
+    </main>
+    <footer>
+      <span>© 2026 Joren Van Utterbeeck</span
+      ><a href="mailto:info@jorenvanutterbeeck.be">info@jorenvanutterbeeck.be</a
+      ><a href="#top">Terug naar boven ↑</a>
+    </footer>
+  </body>
+</html>
